@@ -1,11 +1,11 @@
 {
   "version": "v3",
-  "generated_at": "2026-12-05 22:31:50",
+  "generated_at": "2026-12-06 06:22:24",
   "thresholds": {
-    "elite": 0.81253,
-    "veterano": 0.6984,
-    "experimentado": 0.5749599999999999,
-    "soldado": 0.44062
+    "elite": 0.81246,
+    "veterano": 0.69835,
+    "experimentado": 0.5748599999999999,
+    "soldado": 0.44052
   },
   "target_distribution": [
     0.1,
@@ -72,9 +72,9 @@
     }
   ],
   "ps_stats": {
-    "mean": 0.4237,
-    "median": 0.4864,
-    "p95": 0.7845,
+    "mean": 0.4238,
+    "median": 0.4869,
+    "p95": 0.7844,
     "max": 0.9278
   }
 }
