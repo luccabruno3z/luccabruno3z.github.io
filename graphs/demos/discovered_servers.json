@@ -1,4 +1,9 @@
 {
-  "servers": {},
-  "last_updated": "2026-12-11 12:50:09"
+  "servers": {
+    "[BR/LATAM] ARES Brasil | aresbrasil.com": {
+      "prstats_url": "https://prstats.realitymod.org/server/254/brlatam-ares-brasil-aresbrasilcom",
+      "demo_url": "http://82.38.28.159/trackers/"
+    }
+  },
+  "last_updated": "2026-12-12 04:57:27"
 }
