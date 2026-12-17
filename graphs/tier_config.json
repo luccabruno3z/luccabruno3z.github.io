@@ -1,11 +1,11 @@
 {
   "version": "v3",
-  "generated_at": "2026-12-17 00:34:59",
+  "generated_at": "2026-12-17 07:32:26",
   "thresholds": {
-    "elite": 0.8126,
-    "veterano": 0.6986,
-    "experimentado": 0.5754,
-    "soldado": 0.4419
+    "elite": 0.8128,
+    "veterano": 0.6997,
+    "experimentado": 0.5753,
+    "soldado": 0.4418
   },
   "target_distribution": [
     0.1,
@@ -72,7 +72,7 @@
     }
   ],
   "ps_stats": {
-    "mean": 0.4236,
+    "mean": 0.4237,
     "median": 0.4859,
     "p95": 0.7848,
     "max": 0.928
