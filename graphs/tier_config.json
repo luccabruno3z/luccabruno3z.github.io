@@ -1,11 +1,11 @@
 {
   "version": "v3",
-  "generated_at": "2026-12-20 09:36:24",
+  "generated_at": "2026-12-20 14:33:43",
   "thresholds": {
-    "elite": 0.81252,
+    "elite": 0.81251,
     "veterano": 0.6992,
-    "experimentado": 0.5755,
-    "soldado": 0.44184
+    "experimentado": 0.57542,
+    "soldado": 0.44176000000000004
   },
   "target_distribution": [
     0.1,
