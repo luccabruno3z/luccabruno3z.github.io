@@ -1179,5 +1179,11 @@
         "Performance Score": 0.3483,
         "K/D Ratio": 0.2278,
         "scoring_version": "v3"
+    },
+    {
+        "Date": "2027-01-01",
+        "Performance Score": 0.3481,
+        "K/D Ratio": 0.2278,
+        "scoring_version": "v3"
     }
 ]
